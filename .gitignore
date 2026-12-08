@@ -1,3 +1,7 @@
 *.md
 build
 build/*
+.vscode
+.vscode/*
+vcpkg_installed
+vcpkg_installed/*
