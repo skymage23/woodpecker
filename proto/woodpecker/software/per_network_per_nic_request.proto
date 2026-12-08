@@ -1,0 +1,10 @@
+edition = "2024";
+package woodpecker.networking;
+
+import "woodpecker/networking/per_network_request.proto";
+
+message PerNetworkPerNicRequest {
+    PerNetworkRequest request = 1;
+    string vm_name = 2;
+    string mac_address = 3;
+}

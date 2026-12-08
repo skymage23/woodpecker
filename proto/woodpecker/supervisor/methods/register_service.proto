@@ -1,0 +1,6 @@
+edition = "2024";
+package woodpecker.supervisor;
+
+message SupervisorMethodRequestServiceRequest {
+    string service_socket_path = 2;
+};

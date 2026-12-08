@@ -1,0 +1,13 @@
+edition = "2024";
+package woodpecker.networking;
+
+import "woodpecker/networking/per_network_per_nic.proto";
+import "woodpecker/networking/methods/socket_params.proto"\
+
+message NetworkingMethodAttachvNICToVMCreationNetworkRequest {
+    string mac_address = 1;
+    oneof params {
+        HyperVvNICAttachParams hyperv_params = 2;
+        QEMUvNICAttachParams qemu_params = 3;
+    }
+}

@@ -1,0 +1,16 @@
+edition = "2024";
+
+package woodpecker.networking;
+
+import "woodpecker/networking/request.proto";
+import "woodpecker/networking/methods/service_lookup_response.proto";
+
+message NetworkingAPIResponse {
+    NetworkingAPIRequest request = 1;
+    bool success = 2;
+  
+    oneof return_values {
+        bool retval_bool = 3;
+    }
+}
+

@@ -1,0 +1,12 @@
+edition = "2024";
+package woodpecker.networking;
+
+message HyperVvNICAttachParams {
+    string vm_id = 1;
+    string service_id = 2;
+}
+
+message QEMUVvNICAttachParams {
+    uint32 context_id = 1;
+    uint32 port = 2;
+}

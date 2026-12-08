@@ -1,0 +1,4 @@
+edition = "2024";
+package woodpecker.supervisor;
+import public "woodpecker/supervisor/request.proto";
+import public "woodpecker/supervisor/response.proto";

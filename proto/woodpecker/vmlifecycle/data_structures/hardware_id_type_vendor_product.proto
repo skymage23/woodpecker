@@ -1,0 +1,7 @@
+edition = "2024";
+package woodpecker.vmlifecycle;
+
+message HardwareVendorIdProductId {
+    string vendor_id = 1;
+    string product_id = 2;
+}

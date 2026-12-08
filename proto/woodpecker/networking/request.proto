@@ -1,0 +1,15 @@
+edition = "2024";
+
+package woodpecker.networking;
+
+import "woodpecker/common/api_request.proto";
+import "woodpecker/networking/methods/methods.proto";
+import "woodpecker/networking/per_network_request.proto";
+
+message NetworkingAPIRequest {
+    woodpecker.common.APIRequest request = 1;
+    Methods method = 2;
+    oneof possibilities {
+        PerNetworkRequest per_network_request = 2;
+    }
+}

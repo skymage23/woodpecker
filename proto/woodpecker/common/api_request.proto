@@ -1,0 +1,6 @@
+edition = "2024";
+package woodpecker.common;
+
+message APIRequest {
+    string source = 1;
+}

@@ -1,0 +1,8 @@
+edition = "2024";
+
+import "woodpecker/vmlifecycle/data_structures/vm_disk_info.proto";
+
+message VMDisk {
+    VMDiskInfo disk_info = 1;
+    string disk_path = 2;
+}

@@ -1,0 +1,12 @@
+edition = "2024";
+
+package woodpecker.networking;
+
+import "woodpecker/common/api_request.proto";
+import "woodpecker/networking/methods/methods.proto";
+import "woodpecker/networking/methods/register_service.proto";
+import "woodpecker/networking/methods/service_lookup.proto";
+
+message PerNetworkRequest {
+    string network = 1;
+}

@@ -1,0 +1,14 @@
+edition = "2024";
+package woodpecker.vmlifecycle
+
+import "woodpecker/vmlifecycle/data_structures/hardware.proto"
+import "woodpecker/vmlifecycle/data_structuces/vm_disk_info.proto"
+
+message VirtualMachine {
+    string name = 1;
+    uint32 ram_size = 2; //In MB.
+    uint32 cpu_count = 3;
+    bool start_on_host_boot = 4;
+    repeated Hardware hardware_mappings = 5;
+    repeated VMDiskInfo disk_info = 6;
+}

@@ -1,0 +1,17 @@
+edition = "2024";
+
+package woodpecker.supervisor;
+
+import "woodpecker/common/api_request.proto";
+import "woodpecker/supervisor/methods/methods.proto";
+import "woodpecker/supervisor/methods/register_service.proto";
+import "woodpecker/supervisor/methods/service_lookup.proto";
+
+message SupervisorAPIRequest {
+    woodpecker.common.APIRequest request = 1;
+    Methods method = 2;
+    oneof parameters {
+        SupervisorMethodRequestServiceRequest request_service_request = 3;
+        SupervisorMethodServiceLookupRequest service_lookup_request = 4;
+    }
+}

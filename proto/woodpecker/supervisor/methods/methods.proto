@@ -1,0 +1,10 @@
+edition = "2024";
+package woodpecker.supervisor;
+
+enum Methods {
+  REGISTER_SERVICE = 0;
+  SERVICE_LOOKUP = 1;
+  BOUNCE_SERVICE = 2;
+  SHUTDOWN_SUITE = 3;
+  REQUEST_SERVICE_START = 4;
+}

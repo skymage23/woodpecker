@@ -1,0 +1,9 @@
+edition = "2024";
+package woodpecker.networking;
+
+import "woodpecker/networking/per_network_request.proto";
+
+message NetworkingMethodCreateNetworkRequest {
+    PerNetworkRequest request = 1;
+    int32 maximum_transmission_unit = 2;
+};

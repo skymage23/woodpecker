@@ -1,0 +1,17 @@
+edition = "2024";
+
+package woodpecker.supervisor;
+
+import "woodpecker/supervisor/request.proto";
+import "woodpecker/supervisor/methods/service_lookup_response.proto";
+
+message SupervisorAPIResponse {
+    SupervisorAPIRequest request = 1;
+    bool success = 2;
+  
+    oneof return_values {
+        bool retval_bool = 3;
+        SupervisorMethodRequestServiceResponse request_service_response = 4;
+    }
+}
+

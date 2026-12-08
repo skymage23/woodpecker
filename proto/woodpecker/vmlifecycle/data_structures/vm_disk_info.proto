@@ -1,0 +1,6 @@
+edition = "2024";
+
+message VMDiskInfo {
+    uint32 disk_id = 1;  //?
+    uint32 disk_size_mb = 2;
+}

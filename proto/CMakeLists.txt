@@ -1,0 +1,1 @@
+FindPackage(Protobuf CONFIG REQUIRED)

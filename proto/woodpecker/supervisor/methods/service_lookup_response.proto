@@ -1,0 +1,6 @@
+edition = "2024";
+package woodpecker.supervisor;
+
+message SupervisorMethodRequestServiceResponse {
+    string retval = 3;
+}

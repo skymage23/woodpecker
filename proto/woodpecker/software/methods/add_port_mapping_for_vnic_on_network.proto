@@ -1,0 +1,10 @@
+edition = "2024";
+package woodpecker.networking;
+
+import "woodpecker/networking/per_network_per_nic.proto";
+
+message NetworkingMethodAddPortMappingForvNICOnNetworkRequest {
+    PerNetworkPerNICRequest request = 1;
+    uint32 host_port = 2;
+    uint32 guest_port = 3;
+}

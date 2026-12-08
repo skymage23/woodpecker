@@ -1,0 +1,29 @@
+edition = "2024";
+package woodpecker.vmlifecycle;
+
+enum Methods {
+  //Management:
+  LIST_VMS = 0;
+  CREATE_VM = 1;
+  DELETE_VM = 2;
+  GRACEFULLY_SHUTDOWN_VM = 3;
+  FORCE_VM_OFF = 4;
+  REBOOT_VM = 5;
+  GET_VM_INFO = 6;
+  UPDATE_VM_METADATA = 7;
+  LIST_HOST_HARDWARE = 8; //Also returns hardware status. See "woodpecker-notes3.txt"
+  LIST_HARDWARE_MAPPINGS = 9;
+  GET_VM_CONSOLE = 10;
+  CREATE_VIRTUAL_DISK = 11;
+  LIST_VIRTUAL_DISKS = 12;
+
+
+  //Shared:
+  CLOSE_CONNECTION = 11;
+
+  //General settings:
+  //VM_HDD_SIZE.  //TODO
+  LIST_ALL_HOST_HARDWARE = 12; //Lists ALL host hardware, not just what we have recipes for.
+  RESERVE_HARDWARE = 13;
+  UNRESERVE_HARDWARE = 14;
+}
