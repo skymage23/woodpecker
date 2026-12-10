@@ -1,6 +1,6 @@
 edition = "2024";
 
-import "woodpecker/vmlifecycle/data_structures/vm_disk_info.proto";
+import "woodpecker/vmlifecycle/data-structures/vm-disk-info.proto";
 
 message VMDisk {
     VMDiskInfo disk_info = 1;

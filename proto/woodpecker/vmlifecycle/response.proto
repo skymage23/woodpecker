@@ -1,16 +1,17 @@
 edition = "2024";
 
-package woodpecker.networking;
+package woodpecker.vmlifecycle;
 
-import "woodpecker/networking/request.proto";
-import "woodpecker/networking/methods/service_lookup_response.proto";
+import "woodpecker/vmlifecycle/request.proto";
+import "woodpecker/vmlifecycle/hardware-list-response.proto"
 
-message NetworkingAPIResponse {
-    NetworkingAPIRequest request = 1;
+message VMLifecycleAPIResponse {
+    VMLifecycleAPIRequest request = 1;
     bool success = 2;
   
     oneof return_values {
         bool retval_bool = 3;
+        HardwareListResponse hw_list = 4;
     }
 }
 

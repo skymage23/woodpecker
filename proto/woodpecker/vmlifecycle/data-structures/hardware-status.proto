@@ -1,0 +1,10 @@
+edition = "2024";
+package woodpecker.vmlifecycle;
+
+message HardwareStatus {
+    RELEASED = 0;
+    REQUESTED = 1; //Hardware marked to be reserved, but currently is not as a full reservation requires a reboot.
+    RESERVED = 1; 
+    BOUND = 2; //bound to a VM.
+    RELEASE_CANDIDATE = 3;  //hardware marked to be released, but currently is not as a full release requires a reboot.
+}

@@ -1,8 +1,8 @@
 edition = "2024"
 package woodpecker.vmlifecycle
 
-import "woodpecker/vmlifecycle/data_structures/vm_metadata.proto"
-import "woodpecker/vmlifecycle/data_structures/vm_disk.proto"
+import "woodpecker/vmlifecycle/data-structures/vm-metadata.proto"
+import "woodpecker/vmlifecycle/data-structures/vm-disk.proto"
 message FullVMMetadata {
     string uefi_image_path = 1;
     VirtualMachine motherboard = 2;

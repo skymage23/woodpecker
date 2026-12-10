@@ -1,0 +1,8 @@
+edition = "2024";
+package woodpecker.vmlifecycle;
+
+import "woodpecker/vmlifecycle/data-structures/hardware-with-status.proto"
+
+message HardwareListResponse {
+    repeated HardwareWithStatus hardware_item = 1;
+}

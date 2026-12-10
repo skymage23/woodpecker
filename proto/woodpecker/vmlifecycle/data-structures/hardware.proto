@@ -1,19 +1,14 @@
 edition = "2024";
 package woodpecker.vmlifecycle;
 
-import "woodpecker/vmlifecycle/data_structures/hardware_id_type_vendor_product.proto"
+import "woodpecker/vmlifecycle/data_structures/hardware-id-type-vendor-product.proto"
 enum HardwareBusType {
     PCI_EXPRESS = 0;
     USB = 1;
 }
 
-message Driver {
-    string recipe_path = 1;
-}
-
 message Hardware {
-    HardwareBusType bus_type = 1;
-    Driver driver = 2;
+    HardwareBusType bus_type = 1;       
     oneof parameters {
         HardwareVendorIdProductId vid_pid = 3;
     }

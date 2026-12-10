@@ -10,20 +10,28 @@ enum Methods {
   FORCE_VM_OFF = 4;
   REBOOT_VM = 5;
   GET_VM_INFO = 6;
-  UPDATE_VM_METADATA = 7;
-  LIST_HOST_HARDWARE = 8; //Also returns hardware status. See "woodpecker-notes3.txt"
-  LIST_HARDWARE_MAPPINGS = 9;
-  GET_VM_CONSOLE = 10;
-  CREATE_VIRTUAL_DISK = 11;
+  LIST_HOST_HARDWARE = 7; //Also returns hardware status. See "woodpecker-notes3.txt"
+  LIST_HARDWARE_MAPPINGS = 8;
+  GET_VM_CONSOLE = 9;
+  CREATE_VIRTUAL_DISK = 10;
+  DELETE_VIRTUAL_DISK = 11;
   LIST_VIRTUAL_DISKS = 12;
 
 
   //Shared:
-  CLOSE_CONNECTION = 11;
+  CLOSE_CONNECTION = 13;
 
   //General settings:
   //VM_HDD_SIZE.  //TODO
-  LIST_ALL_HOST_HARDWARE = 12; //Lists ALL host hardware, not just what we have recipes for.
-  RESERVE_HARDWARE = 13;
-  UNRESERVE_HARDWARE = 14;
+  LIST_ALL_HOST_HARDWARE = 14; //Lists ALL host hardware, not just what we have recipes for.
+  RESERVE_HARDWARE = 15;
+  UNRESERVE_HARDWARE = 16;
+  GET_HARDWARE_INFO = 17;
+  VM_UPDATE_RAM = 18 ;
+  VM_UPDATE_CPU_COUNT = 19;
+  VM_ADD_VIRTUAL_DISK = 20;
+  VM_REMOVE_VIRTUAL_DISK = 21;
+  VM_SET_BOOT_ON_HOST_BOOT = 22;
+  VM_BIND_HARDWARE = 23;
+  VM_UNBIND_HARDWARE = 24;
 }

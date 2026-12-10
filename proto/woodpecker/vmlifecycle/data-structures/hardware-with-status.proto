@@ -1,0 +1,10 @@
+edition = "2024";
+package woodpecker.vmlifecycle;
+
+import "woodpecker/vmlifecycle/data-structures/hardware.proto"
+import "woodpecker/vmlifecycle/data-structures/hardware-status.proto"
+
+message HardwareWithStatus {
+    Hardware hardware = 1;
+    HardwareStatus hw_status = 2;
+}

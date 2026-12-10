@@ -1,4 +1,0 @@
-edition = "2024";
-package woodpecker.networking;
-import public "woodpecker/networking/request.proto";
-import public "woodpecker/networking/response.proto";

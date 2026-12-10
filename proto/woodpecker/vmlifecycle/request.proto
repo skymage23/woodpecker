@@ -1,15 +1,19 @@
 edition = "2024";
 
-package woodpecker.networking;
+package woodpecker.vmlifecycle;
 
 import "woodpecker/common/api_request.proto";
-import "woodpecker/networking/methods/methods.proto";
-import "woodpecker/networking/per_network_request.proto";
+import "woodpecker/vmlifecycle/methods/methods.proto";
+import "woodpecker/vmlifecycle/methods/vm-op-request-params.proto";
+import "woodpecker/vmlifecycle/data_structures/vm-disk-info.proto";
 
-message NetworkingAPIRequest {
+message VMLifecycleAPIRequest {
     woodpecker.common.APIRequest request = 1;
     Methods method = 2;
     oneof possibilities {
-        PerNetworkRequest per_network_request = 2;
+      VMOptRequestParams vm_params = 2;
+      uint32 int32_param = 3;
+      bool bool_param = 4;
+      VMDiskInfo disk_info = 5;
     }
 }
